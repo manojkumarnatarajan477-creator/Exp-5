@@ -2,8 +2,26 @@
 ## NAME: MANOJ KUMAR N
 ## REGISTER NUMBER: 212225230168
 # AIM:
+To design and develop a Student Enrollment System using UML diagrams to represent the system's structure, behaviour, and interactions between students, administrators, and the system.
 
 # SRS (Procedure):
+Identify the requirements of the Student Enrollment System.
+
+Identify the actors, such as Student and Administrator.
+
+Draw the Use Case Diagram to represent the interactions between actors and the system.
+
+Draw the Class Diagram to represent the classes, attributes, methods, and relationships.
+
+Draw the Activity Diagram to represent the workflow of student enrollment.
+
+Draw the Sequence Diagram to represent the interaction between objects over time.
+
+Draw the Communication Diagram to represent the communication between objects.
+
+Draw the Package Diagram to represent the organization of system components.
+
+Verify all six UML diagrams based on the system requirements.
 
 # DIAGRAMS:
 (Upload all 6 diagrams)
@@ -36,3 +54,4 @@
 
 
 # RESULT:
+Thus, the Student Enrollment System was successfully designed using six UML diagrams: Use Case, Class, Activity, Sequence, Communication, and Package Diagrams. The system requirements, structure, workflow, and interactions were represented successfully.
